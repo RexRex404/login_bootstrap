@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #0d0d0d;
+  color: #f1e6c8;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: #161616;
+  border-bottom: 2px solid #d4af37;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header .logo {
+  color: #d4af37;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.header nav a {
+  color: #c9bd9a;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 14px;
+}
+
+.header nav a:hover {
+  color: #d4af37;
+}
+
+.acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-borde {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 6px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-borde:hover {
+  background: rgba(212, 175, 55, 0.1);
+}
+
+.btn-dorado {
+  background: #d4af37;
+  border: none;
+  color: #161616;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-dorado:hover {
+  background: #b8860b;
+  color: #fff;
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-image: url("https://images.unsplash.com/photo-1489599162163-3fb9e0a87e6e?w=1600&q=60");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  color: #d4af37;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  font-size: 14px;
+  color: #e8dcb8;
+}
+
+/* ===== SECCIONES ===== */
+.seccion {
+  padding: 2.5rem 2rem;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.seccion h2 {
+  color: #d4af37;
+  margin-bottom: 1.5rem;
+}
+
+.grid-peliculas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  background: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.tarjeta h3 {
+  font-size: 1rem;
+  color: #f1e6c8;
+  padding: 12px 12px 4px;
+}
+
+.tarjeta p {
+  font-size: 13px;
+  color: #a89c7d;
+  padding: 0 12px 12px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #161616;
+  border-top: 2px solid #d4af37;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #a89c7d;
+  font-size: 13px;
+}
+
+.footer .redes a {
+  color: #c9bd9a;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+.footer .redes a:hover {
+  color: #d4af37;
+}
+
+/* ===== MODAL LOGIN / REGISTRO ===== */
+.fondo-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.caja-modal {
+  background: #161616;
+  border: 1px solid #b8860b;
+  padding: 2.5rem;
+  border-radius: 14px;
+  width: 380px;
+  max-width: 90%;
+  box-shadow: 0 0 25px rgba(184, 134, 11, 0.3);
+  position: relative;
+}
+
+.cerrar {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  color: #a89c7d;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.cerrar:hover {
+  color: #d4af37;
+}
+
+.titulo-caja {
+  text-align: center;
+  font-size: 1.6rem;
+  color: #d4af37;
+  margin-bottom: 1.25rem;
+}
+
+.caja-modal h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1.25rem;
+  color: #d4af37;
+  text-align: center;
+}
+
+.caja-modal label {
+  font-size: 13px;
+  color: #c9bd9a;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.form-control {
+  background: #0d0d0d;
+  border: 1px solid #b8860b;
+  color: #f1e6c8;
+}
+
+.form-control:focus {
+  background: #0d0d0d;
+  border-color: #d4af37;
+  color: #f1e6c8;
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25);
+}
+
+.form-control::placeholder {
+  color: #6b6048;
+}
+
+.cambiar {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 13px;
+  color: #a89c7d;
+}
+
+.cambiar a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cambiar a:hover {
+  text-decoration: underline;
+}
+
+.mensaje {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 13px;
+  text-align: center;
+}
+
+.exito {
+  background: rgba(212, 175, 55, 0.15);
+  color: #d4af37;
+  border: 1px solid #d4af37;
+}
+
+.error {
+  background: rgba(178, 34, 34, 0.15);
+  color: #e07a7a;
+  border: 1px solid #b22222;
+}
+
+.oculto {
+  display: none;
+}
